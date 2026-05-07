@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+}
+
+.app {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  background: #7c6af7;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+}
+
+.card.income {
+  border-left: 4px solid #2de08b;
+}
+
+.card.expense {
+  border-left: 4px solid #ff5c7a;
+}
+
+/* PANEL */
+.panel {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* INPUT */
+.panel input,
+.panel select {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  background: #7c6af7;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* LIST */
+li {
+  background: rgba(255,255,255,0.05);
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #f5f5f5;
+  color: black;
+}
+
+body.dark .panel,
+body.dark .card,
+body.dark li {
+  background: white;
+}
+
+/* ===== ANALYTICS (PRO UI) ===== */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.chart-box {
+  background: rgba(255,255,255,0.04);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.chart-box h4 {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #aaa;
+}
+
+/* SMALL CLEAN CHART */
+canvas {
+  max-height: 180px;
+}
